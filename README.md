@@ -1,4 +1,4 @@
-# Nexora
+# Noctis
 
 Nexora is an Android entertainment application in development, planned for anime films, episodic anime, movies, television shows, and series.
 
